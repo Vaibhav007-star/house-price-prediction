@@ -1,0 +1,42 @@
+{
+  "total_sales": 21613,
+  "median_price": 450000.0,
+  "r2": 0.8971,
+  "mae": 66817.0,
+  "rmse": 124701.0,
+  "mape_pct": 12.01,
+  "top_features": [
+    {
+      "feature": "lat",
+      "importance": 0.6809
+    },
+    {
+      "feature": "sqft_living",
+      "importance": 0.2055
+    },
+    {
+      "feature": "grade",
+      "importance": 0.1507
+    },
+    {
+      "feature": "long",
+      "importance": 0.0932
+    },
+    {
+      "feature": "sqft_lot",
+      "importance": 0.0449
+    },
+    {
+      "feature": "view",
+      "importance": 0.018
+    },
+    {
+      "feature": "yr_built",
+      "importance": 0.0168
+    },
+    {
+      "feature": "condition",
+      "importance": 0.0091
+    }
+  ]
+}
